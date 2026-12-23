@@ -10,6 +10,10 @@
     var(--bg);
 }
 
+.checkout-page [hidden] {
+  display: none !important;
+}
+
 .back-link {
   text-decoration: none;
 }
