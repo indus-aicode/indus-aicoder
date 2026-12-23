@@ -39,6 +39,7 @@
         <a href="#craft">Craft</a>
         <a href="#lab">Lab</a>
         <a href="#console">Console</a>
+        <a href="./checkout" class="nav-accent">Subscribe</a>
       </nav>
 
       <div class="header-actions">
@@ -70,7 +71,9 @@
       <a href="#craft">02 — Craft</a>
       <a href="#lab">03 — The Lab</a>
       <a href="#console">04 — Console</a>
-      <a href="#connect">05 — Connect</a>
+      <a href="#membership">05 — Membership</a>
+      <a href="./checkout" class="mobile-ext">Subscription Checkout →</a>
+      <a href="#connect">06 — Connect</a>
       <a href="https://github.com/indus-aicode" target="_blank" rel="noreferrer noopener" class="mobile-ext">GitHub (@indus-aicode) ↗</a>
     </div>
   </header>
@@ -434,7 +437,7 @@
             <input
               id="terminalInput"
               type="text"
-              placeholder="try: help, stack, principles, github, theme ice"
+              placeholder="try: help, stack, subscribe, theme ice"
               spellcheck="false"
             />
           </form>
@@ -444,6 +447,7 @@
             <button type="button" class="term-chip" data-cmd="stack">stack</button>
             <button type="button" class="term-chip" data-cmd="principles">principles</button>
             <button type="button" class="term-chip" data-cmd="github">github</button>
+            <button type="button" class="term-chip" data-cmd="subscribe">subscribe</button>
             <button type="button" class="term-chip" data-cmd="theme ice">theme ice</button>
             <button type="button" class="term-chip" data-cmd="theme ember">theme ember</button>
             <button type="button" class="term-chip" data-cmd="theme volt">theme volt</button>
@@ -453,10 +457,60 @@
       </div>
     </section>
 
+    <!-- Membership Teaser -->
+    <section class="section membership-section" id="membership">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-index">05 / MEMBERSHIP</span>
+            <h2 class="section-title">Go <span class="serif-italic">deeper</span> with Om.</h2>
+          </div>
+          <p class="section-sub">
+            Sample membership tiers wired to our subscription checkout page—ready for <strong>Stripe</strong> or <strong>Dodo Payments</strong> whenever you connect a backend.
+          </p>
+        </div>
+
+        <div class="membership-grid reveal">
+          <article class="tier-card spotlight">
+            <div class="tier-top">
+              <span class="card-index">TIER 01</span>
+              <span class="tier-cycle">PREVIEW</span>
+            </div>
+            <h3>Insider</h3>
+            <div class="tier-price">$9<span>/mo</span></div>
+            <p>Private build logs, early UI drops, and monthly AI workflow notes.</p>
+            <a href="./checkout?plan=insider" class="btn btn-ghost tier-btn">Select Insider →</a>
+          </article>
+
+          <article class="tier-card tier-featured spotlight">
+            <div class="tier-top">
+              <span class="card-index">TIER 02</span>
+              <span class="card-badge">POPULAR</span>
+            </div>
+            <h3>Pro</h3>
+            <div class="tier-price">$29<span>/mo</span></div>
+            <p>Full Lab blueprint library, agent workflow templates, and priority async Q&amp;A.</p>
+            <a href="./checkout?plan=pro" class="btn btn-primary tier-btn">Select Pro →</a>
+          </article>
+
+          <article class="tier-card spotlight">
+            <div class="tier-top">
+              <span class="card-index">TIER 03</span>
+              <span class="tier-cycle">PREVIEW</span>
+            </div>
+            <h3>Studio</h3>
+            <div class="tier-price">$99<span>/mo</span></div>
+            <p>Direct 1:1 architecture reviews, automation audits, and priority build slots.</p>
+            <a href="./checkout?plan=studio" class="btn btn-ghost tier-btn">Select Studio →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Closing CTA -->
     <section class="section connect-section" id="connect">
       <div class="container connect-inner reveal">
-        <span class="section-index">05 / CONNECT</span>
+        <span class="section-index">06 / CONNECT</span>
         <h2 class="connect-title">
           Let's build something<br />
           <span class="serif-italic">unforgettable.</span>
@@ -474,6 +528,10 @@
           >
             <span>github.com/indus-aicode</span>
             <span aria-hidden="true">↗</span>
+          </a>
+          <a href="./checkout" class="btn btn-ghost magnetic">
+            <span>Open Checkout</span>
+            <span aria-hidden="true">→</span>
           </a>
           <button type="button" class="btn btn-ghost magnetic" id="copyBrandBtn">
             <span>Copy Brand Handle</span>
