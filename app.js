@@ -361,6 +361,7 @@
       <span class="term-accent">stack</span> · core tools &amp; architecture<br>
       <span class="term-accent">principles</span> · how Om builds<br>
       <span class="term-accent">github</span> · open verified repository profile<br>
+      <span class="term-accent">subscribe</span> · open membership checkout page<br>
       <span class="term-accent">theme volt | ice | ember</span> · switch live accent<br>
       <span class="term-accent">clear</span> · clear terminal output`,
     whoami: `<strong>Om</strong> — founder &amp; tech specialist behind <strong>indus-aicoder</strong>.<br>
@@ -372,6 +373,7 @@
       02 / Systems that ship cleanly.<br>
       03 / Craft you can feel in every millisecond.`,
     github: `Verified GitHub profile → <a href="https://github.com/indus-aicode" target="_blank" rel="noreferrer noopener">https://github.com/indus-aicode ↗</a>`,
+    subscribe: `Membership checkout (Stripe / Dodo Payments ready) → <a href="./checkout">Open /checkout →</a>`,
   };
 
   function runTerminal(raw) {
@@ -450,6 +452,7 @@
     { label: "Jump to Craft & Stack", hint: "02", run: () => location.hash = "#craft" },
     { label: "Jump to The Lab", hint: "03", run: () => location.hash = "#lab" },
     { label: "Jump to Interactive Console", hint: "04", run: () => { location.hash = "#console"; setTimeout(() => termInput?.focus(), 200); } },
+    { label: "Open Subscription Checkout", hint: "PAY", run: () => location.href = "./checkout" },
     { label: "Inspect: Autonomous Operator", hint: "LAB", run: () => openBlueprint("operator") },
     { label: "Inspect: Obsidian Stack", hint: "LAB", run: () => openBlueprint("obsidian") },
     { label: "Inspect: Kinetic Surface", hint: "LAB", run: () => openBlueprint("kinetic") },
